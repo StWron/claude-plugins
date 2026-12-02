@@ -46,7 +46,7 @@
       "source": {
         "source": "github",
         "repo": "StWron/memory-curator",
-        "sha": "4c67488026b414aa957377256a5d46ac751a8f4e"
+        "sha": "4f49979ce8f11a8981a4b9f25e7b9bec35ab8543"
       },
       "description": "메모리와 하네스를 주기적으로 정제·재편·블라인드 검증하는 스킬. 2단계(체계 재편)는 sfumato 플러그인(Excelsus4/sfumato) 필요"
     },
